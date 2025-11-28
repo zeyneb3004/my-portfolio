@@ -1,0 +1,41 @@
+.edu-section {
+  margin-top: 100px;
+}
+
+.edu-heading {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  display: inline-block;
+  justify-content: center;
+  border-bottom: 3px solid white;
+  padding-bottom: 5px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.edu-heading:hover {
+  color: rgb(88, 88, 247);
+  border-bottom: 3px solid rgb(88, 88, 247);
+}
+
+
+.both-box-edu {
+  display: flex;
+  justify-content: space-between;
+}
+
+@media (max-width: 768px) {
+  .both-box-contact {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.edu-item{
+    color: white;
+      transition: 0.3s ease;
+}
+
+.edu-item:hover {
+  color: rgb(172, 147, 114);
+}

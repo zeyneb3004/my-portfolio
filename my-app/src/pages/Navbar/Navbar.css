@@ -1,0 +1,23 @@
+.navbar {
+
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+}
+
+.navbar-menu {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s ease;
+  margin-right: 20px;
+}
+.navbar a:hover{
+    color: rgb(88, 88, 247);
+    border-bottom: 3px solid rgb(88, 88, 247);
+}

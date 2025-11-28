@@ -1,0 +1,70 @@
+.projects-section {
+  margin-top: 100px;
+}
+
+.projects-list {
+  list-style: none;
+  color: white;
+}
+.projects-list:hover {
+  color: rgb(172, 147, 114);
+}
+
+.projects-list-li {
+  margin-top: 20px;
+}
+
+.projects-heading {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  display: inline-block;
+  justify-content: center;
+  border-bottom: 3px solid white;
+  padding-bottom: 5px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.projects-heading:hover {
+  color: rgb(88, 88, 247);
+  border-bottom: 3px solid rgb(88, 88, 247);
+}
+.projects-button:hover {
+  background-color: #1f2937;
+  color: rgb(172, 147, 114);
+  border: 1px solid rgb(172, 147, 114);
+}
+
+.both-box-projects {
+  display: flex;
+  justify-content: space-between;
+}
+.image {
+  max-width: 400px;
+  height: 300px;
+}
+
+@media (max-width: 768px) {
+  .both-box-projects {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .projects-list-container,
+  .projects-image-container {
+    width: 100%;
+  }
+
+  .projects-image {
+    max-width: 80%;
+  }
+}
+.list {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s ease;
+}
+.list:hover {
+  color: rgb(172, 147, 114);
+}

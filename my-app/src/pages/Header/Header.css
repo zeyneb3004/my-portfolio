@@ -1,0 +1,35 @@
+
+.both-box {
+  text-align: center;
+  gap: 100px;
+  margin-top: 50px;
+display: flex;
+}
+.box-heading {
+  font-size: 40px;
+  color: white;
+}
+.box-paragraph {
+  color: white;
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+.box-anchor {
+  color: white;
+  text-decoration: none;
+  padding: 20px 40px;
+  border-radius: 20px;
+  background-color: #3b82f6;
+  transition: 0.3s;
+}
+.box-anchor:hover {
+  background-color: #2563eb; 
+  transform: scale(1.1);
+}
+.both{
+  display: flex;
+align-self: center;
+}
+.picture{
+  height: 400px;
+}

@@ -1,0 +1,15 @@
+.footer-anchor {
+  text-decoration: none;
+  color: white;
+  transition: 0.3 ease;
+
+}
+.footer-anchor:hover {
+  color: rgb(172, 147, 114);
+}
+.footer-list {
+  list-style: none;
+}
+
+
+
